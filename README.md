@@ -46,7 +46,7 @@ Flashcards and quizzes for vocabulary, verb tenses and n-declension, with audio.
 | DocTrap: defending VLM graders and paper reviewers against hidden instructions in PDFs | Python, VLMs | Team of three, NTU Networking and Multimedia Lab, in progress |
 | 2048 agent: DQN with a CNN feature extractor and reward shaping | Python, Stable-Baselines3 | NTU Reinforcement Learning, Fall 2025 |
 | Seam Carving Engine: content-aware image resizing in hardware | Verilog, Design Compiler | Team project, NTU CVSD, Fall 2026 |
-| [Maze-solving robot car](https://github.com/jerrychen1160/Car_Car_Class-Server): line tracking, BFS routing, RFID, Bluetooth | Arduino C++, Python | Team project, NTU, Spring 2024 |
+| Maze-solving robot car: line tracking, BFS routing, RFID, Bluetooth | Arduino C++, Python | Team project, NTU, Spring 2024 |
 | Matrix chain multiplication with cache tuning | RISC-V assembly, gem5 | Team of two, NTU Computer Architecture, 2025 |
 | Cart-pole simulator with PID and state-feedback control | Python, VPython | NTU Control Systems, Fall 2025 |
 
